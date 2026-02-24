@@ -17,7 +17,7 @@ public class TodoController : ControllerBase
     }
 
     [HttpGet("{id}")]
-    public IActionResult Get(int id)
+    public IActionResult Get(int id)   // метод получения сущности
     {
         var item = _items.FirstOrDefault(x => x.Id == id);
         if (item == null) return NotFound();
@@ -25,7 +25,7 @@ public class TodoController : ControllerBase
     }
 
     [HttpPost]
-    public IActionResult Create([FromBody] TodoItem item)
+    public IActionResult Create([FromBody] TodoItem item) // метод создания сущности
     {
         item.Id = _nextId++;
         _items.Add(item);
@@ -33,7 +33,7 @@ public class TodoController : ControllerBase
     }
 
     [HttpPut("{id}")]
-    public IActionResult Update(int id, [FromBody] TodoItem update)
+    public IActionResult Update(int id, [FromBody] TodoItem update) // метод обновления сущности 
     {
         var item = _items.FirstOrDefault(x => x.Id == id);
         if (item == null) return NotFound();
@@ -44,8 +44,8 @@ public class TodoController : ControllerBase
         return NoContent();
     }
 
-    [HttpDelete("{id}")] // Добавлен атрибут HttpDelete
-    public IActionResult Delete(int id)
+    [HttpDelete("{id}")] 
+    public IActionResult Delete(int id) // метод удаления сущности
     {
         var item = _items.FirstOrDefault(x => x.Id == id);
         if (item == null) return NotFound();
@@ -54,7 +54,7 @@ public class TodoController : ControllerBase
     }
 }
 
-public class TodoItem // Добавлен класс TodoItem для примера
+public class TodoItem 
 {
     public int Id { get; set; }
     public string Title { get; set; }

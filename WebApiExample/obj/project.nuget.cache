@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Xz/+JZaGFyE=",
+  "dgSpecHash": "u0qS9kRD4dU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\WebApiExample.csproj",
+  "projectFilePath": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\WebApiExample.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Ivan_comp\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
     "C:\\Users\\Ivan_comp\\.nuget\\packages\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",

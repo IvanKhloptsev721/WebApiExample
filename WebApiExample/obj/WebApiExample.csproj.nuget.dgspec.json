@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\WebApiExample.csproj": {}
+    "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\WebApiExample.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\WebApiExample.csproj": {
+    "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\WebApiExample.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\WebApiExample.csproj",
+        "projectUniqueName": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\WebApiExample.csproj",
         "projectName": "WebApiExample",
-        "projectPath": "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\WebApiExample.csproj",
+        "projectPath": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\WebApiExample.csproj",
         "packagesPath": "C:\\Users\\Ivan_comp\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\obj\\",
+        "outputPath": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Ivan_comp\\AppData\\Roaming\\NuGet\\NuGet.Config",

@@ -1,18 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\",
+  "WorkspaceRootPath": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DAEEF7BE-1BDC-4CFA-A4EC-D3818D22E5A4}|WebApiExample\\WebApiExample.csproj|c:\\users\\ivan_comp\\source\\repos\\webapiexample\\webapiexample\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAEEF7BE-1BDC-4CFA-A4EC-D3818D22E5A4}|WebApiExample\\WebApiExample.csproj|c:\\users\\ivan_comp\\source\\repos\\dinoapi\\webapiexample\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAEEF7BE-1BDC-4CFA-A4EC-D3818D22E5A4}|WebApiExample\\WebApiExample.csproj|solutionrelative:webapiexample\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAEEF7BE-1BDC-4CFA-A4EC-D3818D22E5A4}|WebApiExample\\WebApiExample.csproj|c:\\users\\ivan_comp\\source\\repos\\webapiexample\\webapiexample\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAEEF7BE-1BDC-4CFA-A4EC-D3818D22E5A4}|WebApiExample\\WebApiExample.csproj|c:\\users\\ivan_comp\\source\\repos\\dinoapi\\webapiexample\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAEEF7BE-1BDC-4CFA-A4EC-D3818D22E5A4}|WebApiExample\\WebApiExample.csproj|solutionrelative:webapiexample\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAEEF7BE-1BDC-4CFA-A4EC-D3818D22E5A4}|WebApiExample\\WebApiExample.csproj|c:\\users\\ivan_comp\\source\\repos\\webapiexample\\webapiexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DAEEF7BE-1BDC-4CFA-A4EC-D3818D22E5A4}|WebApiExample\\WebApiExample.csproj|c:\\users\\ivan_comp\\source\\repos\\dinoapi\\webapiexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DAEEF7BE-1BDC-4CFA-A4EC-D3818D22E5A4}|WebApiExample\\WebApiExample.csproj|solutionrelative:webapiexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAEEF7BE-1BDC-4CFA-A4EC-D3818D22E5A4}|WebApiExample\\WebApiExample.csproj|c:\\users\\ivan_comp\\source\\repos\\dinoapi\\webapiexample\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAEEF7BE-1BDC-4CFA-A4EC-D3818D22E5A4}|WebApiExample\\WebApiExample.csproj|solutionrelative:webapiexample\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,26 +34,37 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebApiExample\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\WeatherForecast.cs",
+              "RelativeToolTip": "WebApiExample\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T13:58:09.354Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\Program.cs",
               "RelativeDocumentMoniker": "WebApiExample\\Program.cs",
-              "ToolTip": "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\Program.cs",
+              "ToolTip": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\Program.cs",
               "RelativeToolTip": "WebApiExample\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T16:04:08.838Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T16:04:08.838Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "TodoController.cs",
-              "DocumentMoniker": "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\Controllers\\TodoController.cs",
+              "DocumentMoniker": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\Controllers\\TodoController.cs",
               "RelativeDocumentMoniker": "WebApiExample\\Controllers\\TodoController.cs",
-              "ToolTip": "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\Controllers\\TodoController.cs",
+              "ToolTip": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\Controllers\\TodoController.cs",
               "RelativeToolTip": "WebApiExample\\Controllers\\TodoController.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-19T16:03:20.379Z",
               "EditorCaption": ""
@@ -58,14 +73,13 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "TodoItem.cs",
-              "DocumentMoniker": "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\Models\\TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\Models\\TodoItem.cs",
               "RelativeDocumentMoniker": "WebApiExample\\Models\\TodoItem.cs",
-              "ToolTip": "C:\\Users\\Ivan_comp\\source\\repos\\WebApiExample\\WebApiExample\\Models\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\Ivan_comp\\source\\repos\\DinoApi\\WebApiExample\\Models\\TodoItem.cs",
               "RelativeToolTip": "WebApiExample\\Models\\TodoItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T16:02:36.414Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T16:02:36.414Z"
             }
           ]
         }
